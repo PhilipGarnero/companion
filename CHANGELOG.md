@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.31.1](https://github.com/The-Vibe-Company/companion/compare/the-companion-v0.31.0...the-companion-v0.31.1) (2026-02-13)
+
+
+### Bug Fixes
+
+* **web:** refresh git branch tracking after session start ([#195](https://github.com/The-Vibe-Company/companion/issues/195)) ([c3cb47b](https://github.com/The-Vibe-Company/companion/commit/c3cb47b56257b866b76abbb66709694cb26e0925))
+
 ## [0.31.0](https://github.com/The-Vibe-Company/companion/compare/the-companion-v0.30.1...the-companion-v0.31.0) (2026-02-13)
 
 
